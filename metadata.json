@@ -1,0 +1,6 @@
+{
+  "name": "Esteban vs Faranbos King",
+  "description": "Juego de plataformas y acción con Esteban a través de 100 fases sobre carreteras con cubos de lava, Darnbos, Don Boss, Mario y el jefe final Faranbos King.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
